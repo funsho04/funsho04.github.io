@@ -199,6 +199,10 @@
     .collage a:hover, .collage a:focus-visible { z-index: 10; transform: translateY(-6px) scale(1.02); }
     .collage a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
     @media (prefers-reduced-motion: reduce) { .collage a { transition: none; } .collage a:hover, .collage a:focus-visible { transform: none; } }
+    .skills-grid { display: grid; gap: 1.25rem; }
+    .skill-group-title { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 0.55rem; font-weight: 700; }
+    .skill-row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+    .skill-badge { line-height: 1.3; }
   </style>
   <script>
     (function () {
@@ -263,17 +267,18 @@
           I specialize in financial modeling, variance reporting and automated business intelligence workflows.
         </p>
         <div class="skills-grid">
-          <span class="skill-badge">Financial Reporting &amp; IFRS</span>
-          <span class="skill-badge">Internal Controls</span>
-          <span class="skill-badge">Financial Analysis &amp; Forecasting</span>
-          <span class="skill-badge">Microsoft Excel (Advanced Modeling)</span>
-          <span class="skill-badge">Power BI &amp; DAX</span>
-          <span class="skill-badge">SQL</span>
-          <span class="skill-badge">Data Modelling</span>
-          <span class="skill-badge">Power Automate &amp; Power Apps</span>
-          <span class="skill-badge">Workflow Automation</span>
-          <span class="skill-badge">SharePoint</span>
-          <span class="skill-badge">Variance &amp; Cost Analysis</span>
+          <div class="skill-group">
+            <h3 class="skill-group-title">Finance &amp; Accounting</h3>
+            <div class="skill-row"><span class="skill-badge">Financial Reporting &amp; IFRS</span><span class="skill-badge">Internal Controls</span><span class="skill-badge">Financial Analysis &amp; Forecasting</span><span class="skill-badge">Variance &amp; Cost Analysis</span></div>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group-title">Data &amp; Analytics</h3>
+            <div class="skill-row"><span class="skill-badge">Microsoft Excel (Advanced Modeling)</span><span class="skill-badge">Power BI &amp; DAX</span><span class="skill-badge">SQL</span><span class="skill-badge">Data Modelling</span></div>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group-title">AI &amp; Automation</h3>
+            <div class="skill-row"><span class="skill-badge">Artificial Intelligence (AI)</span><span class="skill-badge">Workflow Automation</span><span class="skill-badge">Claude Code</span><span class="skill-badge">Gemini</span><span class="skill-badge">Power Automate &amp; Power Apps</span><span class="skill-badge">SharePoint</span></div>
+          </div>
         </div>
           <span class="skill-badge">Artificial Intelligence (AI)</span>
           <span class="skill-badge">Claude Code</span>
